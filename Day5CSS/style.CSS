@@ -1,0 +1,10 @@
+body {
+    background-color: antiquewhite;
+}
+.box {
+    background-color: aquamarine;
+    width: 400px;
+    padding: 10px;
+    margin: 10px;
+    border: 10px solid forestgreen;
+}

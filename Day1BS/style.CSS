@@ -1,0 +1,9 @@
+
+.Mycard {
+    background-image: linear-gradient(to bottom, blue, purple);
+    color: white;
+    margin: 10px;
+    border: 5px solid navy;
+    padding: 10px;
+    border-radius: 5px;
+}
